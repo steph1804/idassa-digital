@@ -6,8 +6,8 @@ export const site = {
   tradeName: 'idassa digital',
   city: 'Zadar',
   email: 'hello@idassa.digital',
-  phone: '+38595901190',
-  phoneDisplay: '+385 95 901 190',
+  phone: '+385959011390',
+  phoneDisplay: '+385 95 901 1390',
   year: 2026,
   // Google tag (Analytics): ID iz Google Analyticsa, G-XXXXXXXXXX ili GTM-XXXXXXX. Prazno = bez analitike i bez trake za kolačiće.
   gaId: 'GTM-T3ZGRZ6D',
