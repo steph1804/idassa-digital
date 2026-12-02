@@ -15,8 +15,11 @@ export const site = {
   heroImage: '/hero/zadar-2000.webp',
   heroImageSmall: '/hero/zadar-1000.webp',
   // Fotografija: Nazrin Babashova, Unsplash (besplatna licenca)
-  // Kad registriraš obrt, upiši podatke ovdje i pojavit će se u podnožju:
-  owner: '', // npr. 'Stipe Prezime'
+  // Podaci o obrtu (prikazuju se u podnožju, politici privatnosti i strukturiranim podacima).
+  legalName: 'IDASSA.DIGITAL',
+  legalForm: 'obrt za računalno programiranje',
+  owner: 'Stjepan Mišulić',
+  mbo: '99429543', // matični broj obrta
   address: '', // npr. 'Ulica 1, 23000 Zadar'
   oib: '',
 };

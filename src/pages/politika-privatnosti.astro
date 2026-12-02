@@ -4,10 +4,10 @@ import { site } from '../data/site';
 ---
 <Base title="Politika privatnosti | idassa.digital" description="Kako idassa.digital prikuplja i obrađuje osobne podatke.">
 <h1>Politika privatnosti</h1>
-<p class="updated">Vrijedi od: 27. studenoga 2026.</p>
+<p class="updated">Vrijedi od: 2. prosinca 2026.</p>
 
 <h2>Tko smo</h2>
-<p>Voditelj obrade osobnih podataka je {site.owner ? `${site.owner}, ${site.city} (${site.tradeName})` : site.name}. Za sva pitanja o privatnosti pišite na {site.email}.</p>
+<p>Voditelj obrade osobnih podataka je {site.owner ? `${site.legalName}, ${site.legalForm}, vl. ${site.owner}, ${site.address || site.city}${site.mbo ? `, MBO: ${site.mbo}` : ''}${site.oib ? `, OIB: ${site.oib}` : ''}` : site.name}. Za sva pitanja o privatnosti pišite na {site.email}.</p>
 
 <h2>Koje podatke prikupljamo</h2>
 {site.gaId

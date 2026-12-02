@@ -27,6 +27,8 @@ const jsonLd = {
       '@id': `${home}#studio`,
       name: site.name,
       alternateName: site.tradeName,
+      legalName: site.legalName,
+      founder: { '@type': 'Person', name: site.owner },
       description: 'Izrada web stranica, Google (SEO) optimizacija, AI optimizacija i digitalni marketing za smještajne objekte, obrte i male tvrtke u cijeloj Hrvatskoj.',
       url: home,
       logo: `${home}assets/icon-512.png`,
