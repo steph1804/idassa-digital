@@ -108,9 +108,9 @@ const ogImage = new URL(ogImagePath, Astro.site);
       <div class="legal">
         <a class="logo" href="/" aria-label={site.name}><Logo /></a>
         {site.owner
-          ? <span>{site.tradeName}, obrt za računalne usluge, vl. {site.owner}</span>
+          ? <span>{site.legalName}, {site.legalForm}, vl. {site.owner}</span>
           : <span>{site.tradeName} · {site.city}</span>}
-        {site.address && <span>{site.address}{site.oib && ` · OIB: ${site.oib}`}</span>}
+        <span>{[site.address || site.city, site.mbo && `MBO: ${site.mbo}`, site.oib && `OIB: ${site.oib}`].filter(Boolean).join(' · ')}</span>
         <span>© {site.year} {site.name}</span>
       </div>
       <div class="links">
