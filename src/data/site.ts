@@ -18,8 +18,8 @@ export const site = {
   // Podaci o obrtu (prikazuju se u podnožju, politici privatnosti i strukturiranim podacima).
   legalName: 'IDASSA.DIGITAL',
   legalForm: 'obrt za računalno programiranje',
-  owner: 'Stjepan Mišulić',
+  owner: '', // vlasnik se ne prikazuje na stranici (Stipe, 2. 12. 2026.)
   mbo: '99429543', // matični broj obrta
-  address: '', // npr. 'Ulica 1, 23000 Zadar'
+  address: 'Obala dr. F. Tuđmana 25, Turanj, Sveti Filip i Jakov, HR',
   oib: '',
 };

@@ -107,8 +107,8 @@ const ogImage = new URL(ogImagePath, Astro.site);
     <footer class="site">
       <div class="legal">
         <a class="logo" href="/" aria-label={site.name}><Logo /></a>
-        {site.owner
-          ? <span>{site.legalName}, {site.legalForm}, vl. {site.owner}</span>
+        {site.legalName
+          ? <span>{site.legalName}, {site.legalForm}</span>
           : <span>{site.tradeName} · {site.city}</span>}
         <span>{[site.address || site.city, site.mbo && `MBO: ${site.mbo}`, site.oib && `OIB: ${site.oib}`].filter(Boolean).join(' · ')}</span>
         <span>© {site.year} {site.name}</span>

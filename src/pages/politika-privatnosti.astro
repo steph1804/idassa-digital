@@ -7,7 +7,7 @@ import { site } from '../data/site';
 <p class="updated">Vrijedi od: 2. prosinca 2026.</p>
 
 <h2>Tko smo</h2>
-<p>Voditelj obrade osobnih podataka je {site.owner ? `${site.legalName}, ${site.legalForm}, vl. ${site.owner}, ${site.address || site.city}${site.mbo ? `, MBO: ${site.mbo}` : ''}${site.oib ? `, OIB: ${site.oib}` : ''}` : site.name}. Za sva pitanja o privatnosti pišite na {site.email}.</p>
+<p>Voditelj obrade osobnih podataka je {site.legalName ? `${site.legalName}, ${site.legalForm}, ${site.address || site.city}${site.mbo ? `, MBO: ${site.mbo}` : ''}${site.oib ? `, OIB: ${site.oib}` : ''}` : site.name}. Za sva pitanja o privatnosti pišite na {site.email}.</p>
 
 <h2>Koje podatke prikupljamo</h2>
 {site.gaId
