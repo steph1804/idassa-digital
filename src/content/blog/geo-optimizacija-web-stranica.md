@@ -6,7 +6,7 @@ date: 2026-12-05T10:00:00+01:00
 
 Kad netko pita ChatGPT "tko radi dobre web stranice za apartmane" ili pročita odgovor koji Google sam napiše iznad rezultata, dobije gotovu preporuku. Ne deset poveznica, nego dva-tri imena i kratko objašnjenje zašto baš oni. Tko je u tom odgovoru, dobiva upit. Tko nije, za tog kupca ne postoji.
 
-Prilagođavanje sadržaja da vas AI alati pronađu, razumiju i preporuče zove se **GEO optimizacija**. GEO dolazi od engleskog *Generative Engine Optimization*, optimizacija za generativne tražilice. To su alati poput ChatGPT-ja, Googleovog AI pregleda, Geminija, Perplexityja i Copilota, koji odgovor ne nađu, nego ga sami sastave. Iako zvuči slično, GEO ovdje nema veze s geografijom ni lokacijom.
+Prilagođavanje sadržaja da vas AI alati pronađu, razumiju i preporuče zove se **GEO optimizacija**. GEO dolazi od engleskog *Generative Engine Optimization*, optimizacija za generativne tražilice. To su alati poput ChatGPT-ja, Googleovog AI pregleda, Geminija, Groka, Perplexityja i Copilota, koji odgovor ne nađu, nego ga sami sastave. Iako zvuči slično, GEO ovdje nema veze s geografijom ni lokacijom.
 
 Ukratko: SEO je optimizacija da vas Google prikaže u rezultatima, a GEO da vas AI spomene u svom odgovoru.
 
