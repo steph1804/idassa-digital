@@ -37,4 +37,15 @@ export const portfolio = [
     accent: '#1A78B4',
     image: '/portfolio/domacin.webp',
   },
+  {
+    name: 'Lanterna Pakoštane',
+    url: 'https://lanternapakostane.hr',
+    domain: 'lanternapakostane.hr',
+    type: 'Restoran · Pakoštane',
+    headline: 'Pizzeria i spaghetteria na rivi',
+    description:
+      'Stranica za pizzeriju i spaghetteriju na rivi u Pakoštanima. Jelovnik s pretragom jela i sastojaka, fotografije jela i terasa, radno vrijeme, karta i vodič kroz mjesto, na 7 jezika.',
+    tags: ['7 jezika', 'Jelovnik s pretragom', 'Karta', 'Vodič kroz mjesto'],
+    accent: '#1F3B5A',
+  },
 ];
