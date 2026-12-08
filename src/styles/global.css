@@ -355,3 +355,13 @@ nav a[aria-current="page"]{color:var(--ink)}
 @media (prefers-reduced-motion:reduce){.menu-panel{animation:none}.bars i{transition:none}}
 header.site > nav{margin-left:auto}
 @media (max-width:520px){header.site > nav{display:none}.menu{margin-left:auto}}
+
+/* Gumb "Na vrh" */
+.to-top{position:fixed;right:16px;bottom:16px;z-index:40;display:inline-flex;align-items:center;gap:6px;padding:10px 14px;background:var(--sun);color:var(--on-sun);border:1.5px solid var(--ink);font-family:var(--body);font-weight:700;font-size:14px;text-decoration:none;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility .2s}
+.to-top.on{opacity:1;visibility:visible;transform:none}
+.to-top:hover{background:var(--ink);color:var(--bg)}
+.to-top:focus-visible{outline:3px solid var(--sea);outline-offset:3px}
+@media (max-width:560px){.to-top span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.to-top{padding:12px}}
+@media (prefers-reduced-motion:reduce){.to-top{transition:none}}
+@media print{.to-top{display:none}}
+body:has(#kolacici-traka:not([hidden])) .to-top{display:none}
