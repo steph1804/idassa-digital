@@ -137,8 +137,7 @@ const ogImage = new URL(ogImagePath, Astro.site);
         e.preventDefault();
         var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
-        var first = document.querySelector('.skip');
-        if (first) first.focus({ preventScroll: true });
+        b.blur();
       });
     })();
   </script>
