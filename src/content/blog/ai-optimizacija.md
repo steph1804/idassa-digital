@@ -1,6 +1,6 @@
 ---
 title: "AI optimizacija: kako da vas ChatGPT i Google AI preporuče"
-description: Sve više ljudi umjesto pretrage pita ChatGPT ili čita Googleov AI odgovor. Evo što AI alati gledaju kad biraju koga preporučiti i kako im pomoći da to budete vi.
+description: "Sve više ljudi umjesto pretrage pita ChatGPT ili Googleov AI. Evo što AI alati gledaju kad biraju koga preporučiti i kako da to budete vi."
 date: 2026-11-27T16:30:00+01:00
 image: /blog/ai-optimizacija-ilustracija-1600.webp
 imageSmall: /blog/ai-optimizacija-ilustracija-800.webp

@@ -1,6 +1,6 @@
 ---
 title: "GEO optimizacija: zašto je vlastita web stranica temelj"
-description: Ljudi sve češće umjesto pretrage pitaju AI. GEO optimizacija znači pojaviti se u tim odgovorima, a sve kreće od vaše web stranice. Objašnjavamo zašto i što na njoj mora biti.
+description: "Ljudi sve češće umjesto pretrage pitaju AI. GEO optimizacija znači pojaviti se u tim odgovorima, a sve kreće od vaše web stranice. Evo zašto."
 date: 2026-12-05T10:00:00+01:00
 image: /blog/geo-optimizacija-ilustracija-1600.webp
 imageSmall: /blog/geo-optimizacija-ilustracija-800.webp

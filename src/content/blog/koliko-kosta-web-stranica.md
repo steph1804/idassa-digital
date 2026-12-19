@@ -1,6 +1,6 @@
 ---
 title: "Koliko košta web stranica i o čemu ovisi cijena"
-description: Od nekoliko stotina do nekoliko tisuća eura. Objašnjavamo od čega se cijena web stranice sastoji, koji su troškovi jednokratni, koji godišnji i na što paziti u ponudi.
+description: "Od nekoliko stotina do nekoliko tisuća eura. Objašnjavamo od čega se sastoji cijena web stranice, koji su troškovi jednokratni, a koji godišnji."
 date: 2026-11-27T17:30:00+01:00
 image: /blog/cijena-stranice-ilustracija-1600.webp
 imageSmall: /blog/cijena-stranice-ilustracija-800.webp

@@ -1,6 +1,6 @@
 ---
 title: "Poslovni e-mail na vlastitoj domeni: zašto i kako do adrese info@vasafirma.hr"
-description: "Adresa poput info@vasafirma.hr izgleda ozbiljnije od Gmaila, rjeđe završava u neželjenoj pošti i ostaje vaša i kad promijenite pružatelja. Evo koje su mogućnosti, koliko koštaju i na što pripaziti kod postavljanja."
+description: "Adresa info@vasafirma.hr ulijeva povjerenje i ostaje vaša. Evo koje su mogućnosti, koliko koštaju i kako je postaviti da pošta ne ide u neželjenu."
 date: 2026-12-19T10:30:00+01:00
 image: /blog/poslovni-email-ilustracija-1600.webp
 imageSmall: /blog/poslovni-email-ilustracija-800.webp
