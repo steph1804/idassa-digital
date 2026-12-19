@@ -118,6 +118,8 @@ const ogImage = new URL(ogImagePath, Astro.site);
         <a href="/politika-privatnosti/">Politika privatnosti</a>
         {site.gaId && <a href="/politika-privatnosti/#kolacici" data-cookie-settings>Postavke kolačića</a>}
         <a href={`mailto:${site.email}`}>{site.email}</a>
+        {site.social.facebook && <a href={site.social.facebook} rel="me noopener" target="_blank">Facebook</a>}
+        {site.social.instagram && <a href={site.social.instagram} rel="me noopener" target="_blank">Instagram</a>}
       </div>
     </footer>
   </div>

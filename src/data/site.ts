@@ -22,4 +22,10 @@ export const site = {
   mbo: '99429543', // matični broj obrta
   address: 'Obala dr. F. Tuđmana 25, Turanj, Sveti Filip i Jakov, HR',
   oib: '',
+  // Profili na društvenim mrežama i Googleu (podnožje + JSON-LD sameAs). Prazno = ne prikazuje se.
+  social: {
+    facebook: 'https://www.facebook.com/idassa.digital',
+    instagram: '',
+    google: '',
+  },
 };
