@@ -1,6 +1,6 @@
 ---
 title: "Je li Facebook ili Instagram dovoljan umjesto web stranice?"
-description: "Mnogi mali poduzetnici misle da im je Facebook ili Instagram profil dovoljan. Za početak jest, ali profil ne posjedujete vi, Google ga slabo prikazuje, a gost u njemu teško nađe cijene i radno vrijeme. Evo kada je društvena mreža dovoljna, a kada vam treba vlastita stranica."
+description: "Je li profil na Facebooku ili Instagramu dovoljan? Za početak jest, ali ga ne posjedujete vi i Google ga slabo prikazuje. Evo kada vam treba vlastita stranica."
 date: 2026-12-16T16:30:00+01:00
 image: /blog/drustvene-mreze-ili-stranica-ilustracija-1600.webp
 imageSmall: /blog/drustvene-mreze-ili-stranica-ilustracija-800.webp

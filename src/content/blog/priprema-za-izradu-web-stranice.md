@@ -1,6 +1,6 @@
 ---
 title: "Što pripremiti prije izrade web stranice: popis u 10 točaka"
-description: Najviše vremena kod izrade stranice ne odlazi na tehniku, nego na čekanje sadržaja. Evo što skupiti unaprijed, od domene i cijena do fotografija i čestih pitanja, da stranica bude gotova brzo i da donosi upite.
+description: "Kod izrade stranice najviše vremena odlazi na čekanje sadržaja. Evo što skupiti unaprijed, od domene i cijena do fotografija, da stranica bude brzo gotova."
 date: 2026-12-06T08:00:00+01:00
 image: /blog/priprema-stranice-ilustracija-1600.webp
 imageSmall: /blog/priprema-stranice-ilustracija-800.webp

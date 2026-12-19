@@ -39,7 +39,7 @@ const jsonLd = {
   ],
 };
 ---
-<Base title={`${post.data.title} | idassa.digital`} description={post.data.description} ogType="article" ogImage={post.data.imageOg ?? post.data.image} ogImageAlt={post.data.imageAlt || post.data.title} published={post.data.date} modified={post.data.updated ?? post.data.date}>
+<Base title={post.data.title.length > 48 ? post.data.title : `${post.data.title} | idassa.digital`} description={post.data.description} ogType="article" ogImage={post.data.imageOg ?? post.data.image} ogImageAlt={post.data.imageAlt || post.data.title} published={post.data.date} modified={post.data.updated ?? post.data.date}>
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   <article class="post">
     <p class="post-back"><a href="/blog/">← Svi članci</a></p>

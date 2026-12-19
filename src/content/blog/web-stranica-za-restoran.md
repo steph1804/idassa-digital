@@ -1,6 +1,6 @@
 ---
 title: "Web stranica za restoran, konobu ili kafić: 8 stvari koje gosti traže"
-description: Gost restoran bira na mobitelu, često na stranom jeziku i u zadnji čas. Evo što mora biti na stranici ugostiteljskog objekta, od jelovnika i radnog vremena do karte i jezika, da gost sjedne baš kod vas.
+description: "Gost restoran bira na mobitelu, često na stranom jeziku. Evo što mora imati stranica restorana, konobe ili kafića, od jelovnika do radnog vremena i karte."
 date: 2026-12-12T15:30:00+01:00
 image: /blog/restoran-stranica-ilustracija-1600.webp
 imageSmall: /blog/restoran-stranica-ilustracija-800.webp
