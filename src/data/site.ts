@@ -25,7 +25,7 @@ export const site = {
   // Profili na društvenim mrežama i Googleu (podnožje + JSON-LD sameAs). Prazno = ne prikazuje se.
   social: {
     facebook: 'https://www.facebook.com/idassa.digital',
-    instagram: '',
+    instagram: 'https://www.instagram.com/idassa.digital/',
     google: '',
   },
 };
