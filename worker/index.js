@@ -46,6 +46,23 @@ function safeEqual(a, b) {
 
 export default {
   async fetch(request, env) {
+    const url = new URL(request.url);
+    // Jedna glavna adresa: www i http trajno (301) preusmjeri na https://idassa.digital
+    if (url.hostname === 'www.idassa.digital' || (url.hostname === 'idassa.digital' && url.protocol === 'http:')) {
+      return Response.redirect(`https://idassa.digital${url.pathname}${url.search}`, 301);
+    }
+    // Probne verzije (npr. 1a2b3c4d.idassa.digital, *.workers.dev) ne smiju u Google
+    if (url.hostname !== 'idassa.digital' && url.hostname !== 'localhost' && url.hostname !== '127.0.0.1') {
+      const res = await handle(request, env);
+      const out = new Response(res.body, res);
+      out.headers.set('X-Robots-Tag', 'noindex');
+      return out;
+    }
+    return handle(request, env);
+  },
+};
+
+async function handle(request, env) {
     // /sitemap.xml je uobičajena adresa; Astro generira /sitemap-index.xml.
     if (new URL(request.url).pathname === '/sitemap.xml') {
       return Response.redirect(new URL('/sitemap-index.xml', request.url).toString(), 301);
@@ -76,5 +93,4 @@ export default {
     out.headers.set('X-Robots-Tag', 'noindex, nofollow');
     out.headers.set('Cache-Control', 'private, no-store');
     return out;
-  },
-};
+  }
