@@ -14,5 +14,5 @@ for (const f of fs.readdirSync('./src/content/blog')) {
 
 export default defineConfig({
   site: 'https://idassa.digital',
-  integrations: [sitemap({ serialize(item) { if (lastmod[item.url]) item.lastmod = lastmod[item.url]; return item; } })],
+  integrations: [sitemap({ filter: (page) => !page.includes('/poveznice/'), serialize(item) { if (lastmod[item.url]) item.lastmod = lastmod[item.url]; return item; } })],
 });

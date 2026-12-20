@@ -1,0 +1,76 @@
+---
+// Stranica s poveznicama za Instagram/Facebook profil ("link in bio").
+import '../styles/global.css';
+import Logo from '../components/Logo.astro';
+import { site } from '../data/site';
+import { getPosts } from '../data/blog';
+const latest = (await getPosts())[0];
+const wa = `https://wa.me/${site.phone.replace('+', '')}`;
+const links = [
+  { href: '/#kontakt', label: 'Pošaljite upit', main: true },
+  { href: wa, label: 'Pišite nam na WhatsApp', ext: true },
+  { href: '/#paketi', label: 'Paketi i cijene' },
+  { href: '/#radovi', label: 'Naši radovi' },
+  ...(latest ? [{ href: `/blog/${latest.id}/`, label: `Novo na blogu: ${latest.data.title.split(":")[0]}` }] : []),
+  { href: '/blog/', label: 'Svi članci' },
+  { href: '/', label: 'Web stranica idassa.digital' },
+];
+const social = [
+  site.social.instagram && { href: site.social.instagram, label: 'Instagram' },
+  site.social.facebook && { href: site.social.facebook, label: 'Facebook' },
+  site.social.google && { href: site.social.google, label: 'Google' },
+].filter(Boolean) as { href: string; label: string }[];
+---
+<!doctype html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Poveznice | idassa.digital</title>
+  <meta name="description" content="Brze poveznice: upit, WhatsApp, paketi i cijene, radovi i blog idassa.digital.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://idassa.digital/poveznice/">
+  <meta name="theme-color" content="#F8F3F0">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/archivo-black-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <meta property="og:title" content="idassa.digital">
+  <meta property="og:image" content="https://idassa.digital/assets/og-image.png">
+  <style>
+    body{min-height:100svh;display:flex;justify-content:center;background:var(--bg)}
+    main{width:100%;max-width:520px;padding:48px 20px 40px;position:relative}
+    .ls-sun{position:fixed;width:280px;height:280px;border-radius:50%;background:var(--sun);right:-150px;top:-150px;z-index:-1}
+    .ls-head{text-align:center;margin-bottom:28px}
+    .ls-head .la{font-size:30px}
+    .ls-head p{color:var(--muted);margin:12px 0 0;font-size:16px;line-height:1.5}
+    .ls-list{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+    .ls-list a{display:block;padding:16px 20px;border:2px solid var(--ink);background:var(--surface);color:var(--ink);text-decoration:none;font-family:var(--display);font-size:17px;line-height:1.3;text-align:center}
+    .ls-list a:hover,.ls-list a:focus-visible{background:var(--sea-soft)}
+    .ls-list a.main{background:var(--sea);border-color:var(--sea);color:#fff}
+    .ls-list a.main:hover,.ls-list a.main:focus-visible{background:var(--ink);border-color:var(--ink)}
+    .ls-soc{display:flex;justify-content:center;gap:20px;margin-top:28px}
+    .ls-soc a{color:var(--ink);font-weight:600}
+    .ls-foot{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}
+    .ls-foot a{color:inherit}
+  </style>
+</head>
+<body>
+  <main>
+    <div class="ls-sun" aria-hidden="true"></div>
+    <header class="ls-head">
+      <a href="/" aria-label="idassa.digital, početna" style="text-decoration:none"><Logo /></a>
+      <p>Izrađujemo brze i jednostavne web stranice za apartmane, restorane, obrte i male tvrtke diljem Hrvatske.</p>
+    </header>
+    <ul class="ls-list">
+      {links.map((l) => (
+        <li><a class={l.main ? 'main' : undefined} href={l.href} {...(l.ext ? { target: '_blank', rel: 'noopener' } : {})}>{l.label}</a></li>
+      ))}
+    </ul>
+    {social.length > 0 && (
+      <nav class="ls-soc" aria-label="Društvene mreže">
+        {social.map((s) => <a href={s.href} target="_blank" rel="me noopener">{s.label}</a>)}
+      </nav>
+    )}
+    <p class="ls-foot"><a href={`mailto:${site.email}`}>{site.email}</a> · <a href={`tel:${site.phone}`}>{site.phoneDisplay}</a></p>
+  </main>
+</body>
+</html>
