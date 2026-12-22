@@ -49,4 +49,16 @@ export const portfolio = [
     accent: '#1F3B5A',
     image: '/portfolio/lanterna.webp',
   },
+  {
+    name: 'Administracija j.d.o.o.',
+    url: 'https://administracija.hr',
+    domain: 'administracija.hr',
+    type: 'Knjigovodstvo · Turanj',
+    headline: 'Vaše knjige u redu, vi mirni',
+    description:
+      'Stranica za knjigovodstveni servis specijaliziran za građevinske i ugostiteljske djelatnosti. Usluge, specijalizacije, tri koraka suradnje, blog, česta pitanja i obrazac za upit, za klijente iz cijele Hrvatske.',
+    tags: ['Knjigovodstvo', 'Blog', 'Česta pitanja', 'Obrazac za upit'],
+    accent: '#1A1A1A',
+    image: '/portfolio/administracija.webp',
+  },
 ];
